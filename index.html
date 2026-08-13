@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Irene Mbuthia — Executive & Operations Virtual Assistant. Calendar and email management, project coordination, research, data entry, travel planning, and AI-integrated workflows.">
+<title>Irene Mbuthia | Executive & Operations Virtual Assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17221f; --muted:#66736e; --paper:#fbfaf7; --white:#fff;
+  --sage:#dfe9e2; --sage2:#a9bfae; --gold:#c6a66a; --line:#e5e8e5;
+  --dark:#1d2925; --shadow:0 20px 55px rgba(23,34,31,.09); --radius:24px;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+nav{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.9);backdrop-filter:blur(14px);border-bottom:1px solid rgba(229,232,229,.8)}
+.navin{height:74px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:700;letter-spacing:.02em}.brand span{color:#78907e}
+.navlinks{display:flex;gap:28px;font-size:14px;color:var(--muted)}.navlinks a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 18px;border-radius:999px;border:1px solid var(--ink);font-weight:600;font-size:14px;transition:.2s}
+.btn.primary{background:var(--dark);color:#fff}.btn.soft{background:var(--sage);border-color:transparent}.btn:hover{transform:translateY(-2px)}
+.hero{padding:78px 0 70px}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#718078;font-weight:700}
+h1,h2{font-family:"Playfair Display",Georgia,serif;line-height:1.08;margin:14px 0}
+h1{font-size:clamp(44px,6vw,76px);max-width:720px}.hero p{font-size:19px;color:var(--muted);max-width:620px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-photo{position:relative}.photo-card{background:#fff;padding:14px;border-radius:30px;box-shadow:var(--shadow);transform:rotate(1deg)}
+.photo-card img{display:block;width:100%;border-radius:20px;aspect-ratio:4/5;object-fit:cover;object-position:center 20%}
+.badge{position:absolute;left:-22px;bottom:28px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:18px;padding:13px 16px;font-size:13px;font-weight:700}
+section{padding:88px 0}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:34px}
+.section-head h2{font-size:44px}.section-head p{max-width:520px;color:var(--muted);margin:0}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 8px 30px rgba(23,34,31,.035)}
+.card .num{font-size:12px;color:#82918a;font-weight:700;letter-spacing:.12em}.card h3{margin:12px 0 8px;font-size:18px}.card p{color:var(--muted);font-size:14px;margin:0}
+.dark{background:var(--dark);color:#fff}.dark .section-head p,.dark .card p{color:#c5d0ca}.dark .card{background:#26332e;border-color:#34423c}.dark .eyebrow{color:#b9c9c0}
+.ai-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.workflow{border-top:3px solid var(--gold)}
+.workflow h3{font-size:20px}.workflow ol{padding-left:19px;color:#c5d0ca}.workflow li{margin:8px 0}
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:50px}.about-copy{font-size:17px;color:var(--muted)}.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.check{padding:14px 16px;background:#fff;border:1px solid var(--line);border-radius:16px;font-weight:600;font-size:14px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.tool{background:var(--sage);padding:10px 14px;border-radius:999px;font-size:13px;font-weight:700}
+.samples{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.sample{overflow:hidden}.sample img{width:100%;height:240px;object-fit:cover;display:block;border-radius:18px;margin-bottom:18px}.sample .meta{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:#839088;font-weight:700}.sample h3{margin:7px 0;font-size:21px}.sample p{color:var(--muted);font-size:14px;margin:0 0 14px}
+.sample-links{display:flex;gap:10px;flex-wrap:wrap}.textlink{font-weight:700;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.contact{background:var(--sage);border-radius:34px;padding:55px}.contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}.contact h2{font-size:48px}.contact p{color:#586660}.contact-list{display:grid;gap:10px}.contact-list a{background:#fff;border:1px solid rgba(23,34,31,.08);padding:14px 16px;border-radius:14px;font-weight:600}
+footer{padding:30px 0 45px;color:#7b8782;font-size:13px}.footerin{display:flex;justify-content:space-between;gap:20px}
+@media(max-width:900px){.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.services{grid-template-columns:1fr 1fr}.ai-grid{grid-template-columns:1fr}.samples{grid-template-columns:1fr}.hero{padding-top:48px}.hero-photo{max-width:600px}.navlinks{display:none}}
+@media(max-width:600px){.services{grid-template-columns:1fr}.checks{grid-template-columns:1fr}.section-head{display:block}.section-head h2{font-size:36px}.contact{padding:34px 24px}.contact h2{font-size:38px}.navin{height:64px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap navin">
+  <a class="brand" href="#top">Irene <span>Mbuthia</span></a>
+  <div class="navlinks"><a href="#services">Services</a><a href="#work">Work Samples</a><a href="#workflow">AI Workflows</a><a href="#contact">Contact</a></div>
+  <a class="btn primary" href="#contact">Let's Talk</a>
+</div></nav>
+
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow">Executive & Operations Virtual Assistant</div>
+    <h1>Calm, organized support for busy people and growing teams.</h1>
+    <p>I help keep calendars, inboxes, projects, research and travel details moving — with clear communication, strong attention to detail and a willingness to learn fast.</p>
+    <div class="actions">
+      <a class="btn primary" href="#work">View My Work</a>
+      <a class="btn soft" href="#contact">Book a Discovery Call</a>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <div class="photo-card"><img src="assets/irene-mbuthia.png" alt="Irene Mbuthia"></div>
+    <div class="badge">Professional · Detail-oriented · Fast learner</div>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">What I support</div><h2>Executive support that keeps work moving.</h2></div><p>Practical, reliable support across the everyday details that can consume a leader's time.</p></div>
+  <div class="services">
+    <div class="card"><div class="num">01</div><h3>Calendar & Email Management</h3><p>Inbox organization, scheduling, meeting coordination, follow-ups and keeping priorities visible.</p></div>
+    <div class="card"><div class="num">02</div><h3>Project Coordination</h3><p>Action tracking, meeting documentation, task follow-up, file organization and team communication.</p></div>
+    <div class="card"><div class="num">03</div><h3>Data Entry & Research</h3><p>Structured data entry, online research, information gathering and clear presentation of findings.</p></div>
+    <div class="card"><div class="num">04</div><h3>Travel Planning</h3><p>Itineraries, travel packs, schedules, logistics and organized reference information for busy travelers.</p></div>
+  </div>
+</div></section>
+
+<section id="workflow" class="dark"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">AI-integrated workflow orientation</div><h2>Smart workflows, human oversight.</h2></div><p>I use AI as a productivity layer — not as a replacement for judgment, verification or professional communication.</p></div>
+  <div class="ai-grid">
+    <div class="card workflow"><div class="num">WORKFLOW 01</div><h3>Inbox → Priority → Action</h3><ol><li>Group messages by urgency and topic.</li><li>Use AI to summarize long threads and draft options.</li><li>Human-check tone, facts, recipients and next actions.</li></ol></div>
+    <div class="card workflow"><div class="num">WORKFLOW 02</div><h3>Meeting → Notes → Follow-up</h3><ol><li>Prepare an agenda and meeting context.</li><li>Turn notes into clear actions and owners.</li><li>Track deadlines and prepare follow-up communication.</li></ol></div>
+    <div class="card workflow"><div class="num">WORKFLOW 03</div><h3>Research → Brief → Decision</h3><ol><li>Collect information from relevant sources.</li><li>Use AI to structure and condense the material.</li><li>Verify important details and deliver a decision-ready brief.</li></ol></div>
+  </div>
+</div></section>
+
+<section><div class="wrap about-grid">
+  <div><div class="eyebrow">About me</div><h2>Professional, curious and built for detail.</h2></div>
+  <div>
+    <p class="about-copy">My working style is organized and communication-focused. I pay attention to the small details that affect schedules, documents, client communication and follow-through. I am eager to learn new systems and adapt quickly to the way each client works.</p>
+    <div class="checks"><div class="check">✓ Strong communication</div><div class="check">✓ Attention to detail</div><div class="check">✓ Fast learner</div><div class="check">✓ Independent & dependable</div></div>
+    <div class="eyebrow" style="margin-top:30px">Tools</div>
+    <div class="tools"><span class="tool">Google Workspace</span><span class="tool">Slack</span><span class="tool">Canva</span><span class="tool">Notion</span><span class="tool">Zoom</span><span class="tool">ChatGPT</span><span class="tool">Calendly</span><span class="tool">HubSpot</span></div>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">Selected work samples</div><h2>Proof of how I organize information.</h2></div><p>These samples demonstrate meeting coordination, research, travel planning and client-facing support.</p></div>
+  <div class="samples">
+    <article class="card sample"><img src="assets/email-management.png" alt="Email management work sample"><div class="meta">Email management</div><h3>Inbox organization</h3><p>A real email-management workspace showing structured labels and prioritization.</p><div class="sample-links"><a class="textlink" href="assets/email-management.png" target="_blank">Open image ↗</a></div></article>
+    <article class="card sample"><img src="assets/calendar-management.png" alt="Calendar management work sample"><div class="meta">Calendar management</div><h3>Weekly calendar coordination</h3><p>A real calendar sample showing meetings, work blocks, learning sessions and personal commitments.</p><div class="sample-links"><a class="textlink" href="assets/calendar-management.png" target="_blank">Open image ↗</a></div></article>
+    <article class="card sample"><div class="meta">Project coordination</div><h3>Meeting agenda & planning</h3><p>A structured fundraising planning meeting document with agenda items, responsibilities, deadlines and follow-up notes.</p><div class="sample-links"><a class="btn soft" href="samples/meeting-agenda.pdf" target="_blank">View PDF ↗</a></div></article>
+    <article class="card sample"><div class="meta">Data entry & research</div><h3>California cities & parks research</h3><p>A concise research sheet organizing city, park-count, area and population information.</p><div class="sample-links"><a class="btn soft" href="samples/research-california.pdf" target="_blank">View PDF ↗</a></div></article>
+    <article class="card sample"><div class="meta">Travel planning</div><h3>Rome travel pack</h3><p>A multi-page travel pack covering requirements, etiquette, event information, budget and itinerary details.</p><div class="sample-links"><a class="btn soft" href="samples/travel-pack.pdf" target="_blank">View PDF ↗</a></div></article>
+    <article class="card sample"><div class="meta">Client support</div><h3>Airbnb VA proposal</h3><p>A client-facing proposal demonstrating concise communication, service understanding and transparent positioning.</p><div class="sample-links"><a class="btn soft" href="samples/airbnb-proposal.pdf" target="_blank">View PDF ↗</a></div></article>
+  </div>
+</div></section>
+
+<section><div class="wrap"><div class="contact" id="contact"><div class="contact-grid">
+  <div><div class="eyebrow">Available for opportunities</div><h2>Need a reliable extra pair of hands?</h2><p>Let's talk about the systems, tasks and priorities you need support with.</p><div class="actions"><a class="btn primary" href="#contact">Book a Discovery Call</a></div></div>
+  <div class="contact-list">
+    <a href="mailto:irenembuthia38@gmail.com">✉ Email me</a>
+    <a href="tel:+254115390073">☎ Call me</a>
+    <a href="https://wa.me/254115390073" target="_blank">◉ WhatsApp</a>
+    <a href="https://www.linkedin.com/in/irene-mbuthia-601037313" target="_blank">in LinkedIn</a>
+  </div>
+</div></div></div></section>
+</main>
+<footer><div class="wrap footerin"><span>© 2026 Irene Mbuthia</span><span>Executive & Operations Virtual Assistant</span></div></footer>
+</body>
+</html>
